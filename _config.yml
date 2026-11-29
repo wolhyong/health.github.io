@@ -19,7 +19,7 @@ author:
 # image: "/assets/img/og-default.png"
 
 # ── Google 검색·분석 ──────────────────────────
-# google_site_verification: Search Console URL 접두어 속성 인증 코드
+# google_site_verification: Search Console 인증 코드 (jekyll-seo-tag가 메타태그로 출력)
 # google_analytics: GA4 측정 ID (비워 두면 태그를 넣지 않습니다)
 google_site_verification: "6qLVvJxlCK6YUlrXPmv8B804b09exkynedu4zOR9kDc"
 google_analytics: "G-XL8RF67KD7"
