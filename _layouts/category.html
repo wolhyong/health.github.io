@@ -1,0 +1,35 @@
+---
+layout: default
+---
+{%- assign _posts = site.categories[page.category_name] -%}
+<div class="wrapper">
+  <section class="archive">
+    <header class="archive__head">
+      <p class="archive__eyebrow">카테고리</p>
+      <h1 class="archive__title">{{ page.category_name }}</h1>
+      <p class="archive__desc">{{ page.description }}</p>
+      <p class="archive__count">글 {{ _posts | size }}편</p>
+    </header>
+
+    {%- if _posts.size > 0 %}
+    <div class="card-grid">
+      {%- for p in _posts %}
+      {% include post-card.html post=p %}
+      {%- endfor %}
+    </div>
+    {%- else %}
+    <p class="empty">아직 이 카테고리에 글이 없습니다. 곧 새로운 글로 찾아뵙겠습니다.</p>
+    {%- endif %}
+
+    <nav class="archive__nav" aria-label="다른 카테고리">
+      <p class="archive__nav-title">다른 카테고리</p>
+      <ul class="chip-list">
+        {%- for c in site.data.categories %}
+        {%- unless c.name == page.category_name %}
+        <li><a class="chip" href="{{ c.url | relative_url }}">{{ c.name }} <span class="chip__count">{{ site.categories[c.name] | size }}</span></a></li>
+        {%- endunless %}
+        {%- endfor %}
+      </ul>
+    </nav>
+  </section>
+</div>

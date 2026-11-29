@@ -1,0 +1,81 @@
+---
+layout: default
+---
+{%- assign _cat = page.categories | first -%}
+{%- assign _catmeta = site.data.categories | where: "name", _cat | first -%}
+<article class="post">
+  <div class="wrapper wrapper--narrow">
+
+    <nav class="breadcrumb" aria-label="현재 위치">
+      <a href="{{ '/' | relative_url }}">홈</a>
+      <span class="breadcrumb__sep" aria-hidden="true">/</span>
+      {%- if _catmeta -%}
+      <a href="{{ _catmeta.url | relative_url }}">{{ _cat }}</a>
+      {%- else -%}
+      <span>{{ _cat }}</span>
+      {%- endif -%}
+      <span class="breadcrumb__sep" aria-hidden="true">/</span>
+      <span class="breadcrumb__current" aria-current="page">{{ page.title | truncate: 30 }}</span>
+    </nav>
+
+    <header class="post-header">
+      <p class="post-badges">
+        <span class="badge{% if _catmeta %} badge--{{ _catmeta.slug }}{% endif %}">{{ _cat }}</span>
+        {%- for tag in page.tags limit: 2 %}
+        <span class="tag">#{{ tag }}</span>
+        {%- endfor %}
+      </p>
+      <h1 class="post-title">{{ page.title }}</h1>
+      {%- if page.description %}
+      <p class="post-lede">{{ page.description }}</p>
+      {%- endif %}
+      <div class="post-meta">
+        <span class="post-meta__item">
+          {% include icon.html name="calendar" size="15" %}
+          <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y년 %m월 %d일" }}</time>
+        </span>
+        {%- if page.last_modified_at %}
+        <span class="post-meta__item">수정 {{ page.last_modified_at | date: "%Y.%m.%d" }}</span>
+        {%- endif %}
+        <span class="post-meta__item">
+          {% include icon.html name="clock" size="15" %}
+          <span>약 {% include reading-time.html content=page.content %}분</span>
+        </span>
+      </div>
+    </header>
+
+    {% include ad.html slot="post_top" %}
+    {% include disclaimer-box.html %}
+
+    <nav class="toc" id="post-toc" aria-label="목차" hidden>
+      <p class="toc__title">{% include icon.html name="note" size="16" %}<span>목차</span></p>
+      <ol class="toc__list" id="post-toc-list"></ol>
+    </nav>
+
+    <div class="prose" id="post-content">
+      {{ content }}
+    </div>
+
+    {% include ad.html slot="post_bottom" %}
+    {% include author-box.html %}
+
+    {%- if page.previous or page.next %}
+    <nav class="post-nav" aria-label="이전 글과 다음 글">
+      {%- if page.previous %}
+      <a class="post-nav__item" href="{{ page.previous.url | relative_url }}">
+        <span class="post-nav__label">이전 글</span>
+        <strong>{{ page.previous.title }}</strong>
+      </a>
+      {%- endif %}
+      {%- if page.next %}
+      <a class="post-nav__item post-nav__item--next" href="{{ page.next.url | relative_url }}">
+        <span class="post-nav__label">다음 글</span>
+        <strong>{{ page.next.title }}</strong>
+      </a>
+      {%- endif %}
+    </nav>
+    {%- endif %}
+
+    {% include related-posts.html %}
+  </div>
+</article>

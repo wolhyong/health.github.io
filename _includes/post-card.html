@@ -1,0 +1,14 @@
+{%- assign _cat = include.post.categories | first -%}
+{%- assign _catmeta = site.data.categories | where: "name", _cat | first -%}
+<article class="card" data-cat="{{ _cat }}">
+  <a class="card__link" href="{{ include.post.url | relative_url }}">
+    <span class="badge{% if _catmeta %} badge--{{ _catmeta.slug }}{% endif %}">{{ _cat }}</span>
+    <h3 class="card__title">{{ include.post.title }}</h3>
+    <p class="card__excerpt">{{ include.post.description | default: include.post.excerpt | strip_html | normalize_whitespace | truncate: 110 }}</p>
+    <p class="card__meta">
+      <time datetime="{{ include.post.date | date_to_xmlschema }}">{{ include.post.date | date: "%Y.%m.%d" }}</time>
+      <span class="card__dot" aria-hidden="true">·</span>
+      <span>{% include reading-time.html content=include.post.content %}분 읽기</span>
+    </p>
+  </a>
+</article>

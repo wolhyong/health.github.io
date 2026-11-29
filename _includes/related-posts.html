@@ -1,0 +1,13 @@
+{%- assign _cat = page.categories | first -%}
+{%- assign _rel = site.categories[_cat] -%}
+{%- assign _others = _rel | where_exp: "p", "p.url != page.url" -%}
+{%- if _others.size > 0 %}
+<section class="related" aria-labelledby="related-title">
+  <h2 class="related__title" id="related-title">같은 카테고리의 글</h2>
+  <div class="card-grid card-grid--compact">
+    {%- for p in _others limit: 3 %}
+    {% include post-card.html post=p %}
+    {%- endfor %}
+  </div>
+</section>
+{%- endif -%}

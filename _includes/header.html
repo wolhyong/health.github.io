@@ -1,0 +1,27 @@
+<a class="skip-link" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="wrapper site-header__inner">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} 홈">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="26" height="26" role="presentation"><rect width="64" height="64" rx="15" fill="currentColor"/><path d="M32 17v30M17 32h30" stroke="#fff" stroke-width="7" stroke-linecap="round"/></svg>
+      </span>
+      <span class="brand__text">
+        <strong>{{ site.title }}</strong>
+        <small>{{ site.tagline }}</small>
+      </span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="메뉴 열기" data-nav-toggle>
+      <span class="nav-toggle__open">{% include icon.html name="menu" size="22" %}</span>
+      <span class="nav-toggle__close">{% include icon.html name="close" size="22" %}</span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="주요 메뉴">
+      <a href="{{ '/' | relative_url }}"{% if page.url == "/" %} class="is-active" aria-current="page"{% endif %}>홈</a>
+      {%- for c in site.data.categories %}
+      <a href="{{ c.url | relative_url }}"{% if page.url == c.url %} class="is-active" aria-current="page"{% endif %}>{{ c.name }}</a>
+      {%- endfor %}
+      <a href="{{ '/about/' | relative_url }}"{% if page.url == "/about/" %} class="is-active" aria-current="page"{% endif %}>소개</a>
+    </nav>
+  </div>
+</header>

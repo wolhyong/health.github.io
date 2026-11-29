@@ -1,0 +1,31 @@
+<footer class="site-footer">
+  <div class="wrapper site-footer__inner">
+    <div class="site-footer__brand">
+      <p class="site-footer__title">{{ site.title }}</p>
+      <p class="site-footer__desc">공신력 있는 자료를 확인해 정리하는 건강 정보 블로그입니다. 모든 글은 참고용이며, 진단과 치료는 의료진과 상담하세요.</p>
+    </div>
+
+    <nav class="site-footer__col" aria-label="카테고리">
+      <p class="site-footer__head">카테고리</p>
+      {%- for c in site.data.categories %}
+      <a href="{{ c.url | relative_url }}">{{ c.name }}</a>
+      {%- endfor %}
+    </nav>
+
+    <nav class="site-footer__col" aria-label="블로그 안내">
+      <p class="site-footer__head">안내</p>
+      <a href="{{ '/about/' | relative_url }}">블로그 소개</a>
+      <a href="{{ '/privacy/' | relative_url }}">개인정보처리방침</a>
+      <a href="{{ '/disclaimer/' | relative_url }}">의학 정보 면책조항</a>
+      <a href="{{ '/contact/' | relative_url }}">문의</a>
+      <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+    </nav>
+  </div>
+
+  <div class="wrapper site-footer__bottom">
+    <p>&copy; {{ site.time | date: "%Y" }} {{ site.title }}. All rights reserved.</p>
+    <p class="site-footer__legal">본 사이트는 Google AdSense 광고를 통해 운영됩니다. 광고 내용은 사이트 운영자의 의학적 견해와 무관합니다.</p>
+  </div>
+</footer>
+
+<button class="to-top" type="button" aria-label="맨 위로" data-to-top hidden>{% include icon.html name="up" size="20" %}</button>

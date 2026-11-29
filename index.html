@@ -1,0 +1,75 @@
+---
+layout: default
+description: "국가건강검진과 지원금, 영양제 성분, 생활 속 증상과 루틴을 국민건강보험공단·질병관리청·식약처 등 공공 자료로 확인해 정리하는 건강 정보 블로그입니다."
+---
+<section class="hero">
+  <div class="wrapper hero__inner">
+    <p class="hero__eyebrow">건강 정보, 근거부터</p>
+    <h1 class="hero__title">검색보다 먼저,<br><span class="hero__accent">근거</span>를 확인합니다</h1>
+    <p class="hero__desc">
+      국가건강검진과 지원금, 영양제 성분, 생활 속 증상과 루틴을
+      공공 자료와 학술 문헌으로 확인해 정리합니다.
+    </p>
+    <div class="hero__tiles">
+      {%- for c in site.data.categories %}
+      <a class="tile" href="{{ c.url | relative_url }}">
+        <span class="tile__icon">{% include icon.html name=c.icon size="22" %}</span>
+        <span class="tile__name">{{ c.name }}</span>
+        <span class="tile__summary">{{ c.summary }}</span>
+        <span class="tile__count">{{ site.categories[c.name] | size }}편</span>
+      </a>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="latest">
+  <div class="wrapper">
+    <div class="latest__head">
+      <h2 class="section-title">최신 글</h2>
+      <div class="filters" role="group" aria-label="카테고리 필터">
+        <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">전체</button>
+        {%- for c in site.data.categories %}
+        <button type="button" class="filter" data-filter="{{ c.name }}" aria-pressed="false">{{ c.name }}</button>
+        {%- endfor %}
+      </div>
+    </div>
+
+    {%- if site.posts.size > 0 %}
+    <div class="card-grid" id="post-grid">
+      {%- for post in site.posts %}
+      {% include post-card.html post=post %}
+      {%- endfor %}
+    </div>
+    <p class="empty" id="post-empty" hidden>이 카테고리의 글을 준비하고 있습니다.</p>
+    {%- else %}
+    <p class="empty">첫 글을 준비하고 있습니다.</p>
+    {%- endif %}
+  </div>
+</section>
+
+{% include ad.html slot="home" %}
+
+<section class="principles">
+  <div class="wrapper">
+    <h2 class="section-title">이 블로그가 글을 쓰는 방식</h2>
+    <ul class="principles__list">
+      <li>
+        <span class="principles__num">01</span>
+        <strong>출처를 먼저 확인합니다</strong>
+        <p>국민건강보험공단, 질병관리청, 식품의약품안전처, 보건복지부의 공개 자료와 학술 논문을 근거로 쓰고, 글마다 참고자료를 남깁니다.</p>
+      </li>
+      <li>
+        <span class="principles__num">02</span>
+        <strong>숫자와 기준을 그대로 옮깁니다</strong>
+        <p>검진 주기, 섭취 기준, 비용처럼 확인 가능한 값은 원문 기준으로 적고, 추정과 단정을 구분합니다.</p>
+      </li>
+      <li>
+        <span class="principles__num">03</span>
+        <strong>바뀌면 고칩니다</strong>
+        <p>제도와 기준이 개정되면 글을 수정하고 수정일을 표시합니다. 잘못된 내용은 <a href="{{ '/contact/' | relative_url }}">문의</a>로 알려주세요.</p>
+      </li>
+    </ul>
+    <p class="principles__more"><a class="text-link" href="{{ '/about/' | relative_url }}">편집 원칙 자세히 보기 {% include icon.html name="arrow-right" size="16" %}</a></p>
+  </div>
+</section>

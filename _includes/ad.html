@@ -1,0 +1,26 @@
+{%- comment -%}
+  AdSense 광고 단위.
+  site.adsense_client 가 비어 있으면 아무것도 출력하지 않습니다(마크업·여백 없음).
+  광고가 켜지면 min-height 로 자리를 잡아 두어 CLS(레이아웃 밀림)를 줄입니다.
+  사용법: {% include ad.html slot="post_top" %}
+{%- endcomment -%}
+{%- if site.adsense_client and site.adsense_client != "" -%}
+  {%- assign _slot = "" -%}
+  {%- case include.slot -%}
+    {%- when "post_top" -%}{%- assign _slot = site.adsense_slots.post_top -%}
+    {%- when "post_bottom" -%}{%- assign _slot = site.adsense_slots.post_bottom -%}
+    {%- when "home" -%}{%- assign _slot = site.adsense_slots.home -%}
+  {%- endcase -%}
+  {%- if _slot and _slot != "" %}
+<aside class="ad-slot" aria-label="광고">
+  <span class="ad-slot__label">AD</span>
+  <ins class="adsbygoogle"
+       style="display:block"
+       data-ad-client="{{ site.adsense_client }}"
+       data-ad-slot="{{ _slot }}"
+       data-ad-format="auto"
+       data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</aside>
+  {%- endif -%}
+{%- endif -%}

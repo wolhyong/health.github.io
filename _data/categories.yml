@@ -1,0 +1,26 @@
+# 카테고리 정의 — 내비게이션·홈·카테고리 페이지가 모두 이 파일을 읽습니다.
+# 새 카테고리를 추가하려면 여기에 한 항목을 더하고, /category/<slug>/index.html 을 하나 더 만드세요.
+
+- name: "건강지원금"
+  slug: "health-support"
+  url: "/category/health-support/"
+  icon: "wallet"
+  summary: "건강검진·의료비 환급·지원금"
+
+- name: "영양제"
+  slug: "supplements"
+  url: "/category/supplements/"
+  icon: "pill"
+  summary: "영양제·건강기능식품 성분 비교"
+
+- name: "증상·검진"
+  slug: "symptoms-checkup"
+  url: "/category/symptoms-checkup/"
+  icon: "stethoscope"
+  summary: "생활 증상·건강검진 수치 가이드"
+
+- name: "생활루틴"
+  slug: "daily-routine"
+  url: "/category/daily-routine/"
+  icon: "leaf"
+  summary: "식단·혈당·수면 루틴"

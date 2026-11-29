@@ -1,0 +1,66 @@
+# ─────────────────────────────────────────────
+#  건강노트 — Jekyll config (GitHub Pages, legacy build)
+# ─────────────────────────────────────────────
+
+title: "건강노트"
+tagline: "근거로 읽는 건강 정보"
+description: "건강검진·지원금, 영양제 성분, 생활 속 증상과 루틴을 공신력 있는 자료로 정리해 안내하는 건강 정보 블로그입니다."
+lang: ko-KR
+timezone: Asia/Seoul
+
+# GitHub Pages 주소 (프로젝트 사이트이므로 baseurl 이 필요합니다)
+url: "https://wolhyong.github.io"
+baseurl: "/health.github.io"
+
+author:
+  name: "건강노트 편집팀"
+
+# 사이트 전체 기본 이미지 (og:image) — 필요할 때 경로를 넣으세요
+# image: "/assets/img/og-default.png"
+
+# ── Google AdSense ────────────────────────────
+# adsense_client 예: "ca-pub-1234567890123456"
+# 비워 두면 광고 영역이 화면에 전혀 그려지지 않습니다(레이아웃도 그대로).
+adsense_client: ""
+adsense_slots:
+  post_top: ""        # 본문 위 광고 단위(data-ad-slot)
+  post_bottom: ""     # 본문 아래 광고 단위
+  home: ""            # 홈 하단 광고 단위
+
+# ── 빌드 설정 ─────────────────────────────────
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    css_class: "highlight"
+
+permalink: /posts/:title/
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+
+feed:
+  posts_limit: 20
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "page"
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
