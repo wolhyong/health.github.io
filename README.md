@@ -100,6 +100,11 @@ bundle install
 bundle exec jekyll serve
 ```
 
+## 캐시 갱신
+
+`_includes/head.html`의 `main.css?v=2`, `_layouts/default.html`의 `main.js?v=2`는 브라우저 캐시를
+비우기 위한 버전 값입니다. CSS·JS를 고친 뒤 배포했다면 이 숫자를 하나 올려 주세요.
+
 ## 배포
 
 `main` 브랜치에 push하면 GitHub Pages(Deploy from a branch → main / root)가 자동으로 빌드합니다.
