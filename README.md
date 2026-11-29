@@ -1,9 +1,9 @@
 # 건강노트 — health.github.io
 
 근거를 확인해 건강 정보를 정리하는 Jekyll 블로그입니다.
-GitHub Pages(기본 빌드)에서 동작하도록 **표준 화이트리스트 플러그인만** 사용합니다.
+Cloudflare Pages에서 빌드·배포되며, **표준 화이트리스트 플러그인만** 사용합니다.
 
-- 라이브: <https://wolhyong.github.io/health.github.io/>
+- 라이브: <https://health-note.pages.dev/>
 - 테마: 직접 제작한 커스텀 스킨 (`_layouts`, `_includes`, `assets/css/main.css`)
 
 ## 구조

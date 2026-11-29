@@ -1,5 +1,5 @@
 # ─────────────────────────────────────────────
-#  건강노트 — Jekyll config (GitHub Pages, legacy build)
+#  건강노트 — Jekyll config (Cloudflare Pages 빌드)
 # ─────────────────────────────────────────────
 
 title: "건강노트"
@@ -8,9 +8,9 @@ description: "건강검진·지원금, 영양제 성분, 생활 속 증상과 �
 lang: ko-KR
 timezone: Asia/Seoul
 
-# GitHub Pages 주소 (프로젝트 사이트이므로 baseurl 이 필요합니다)
-url: "https://wolhyong.github.io"
-baseurl: "/health.github.io"
+# Cloudflare Pages 주소 (루트 도메인에서 서빙되므로 baseurl 은 비워 둡니다)
+url: "https://health-note.pages.dev"
+baseurl: ""
 
 author:
   name: "건강노트 편집팀"
