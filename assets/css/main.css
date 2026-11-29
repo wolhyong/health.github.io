@@ -639,8 +639,14 @@ button { font: inherit; color: inherit; }
   font-size: .82em;
 }
 .toc__item--3 .toc__link::before {
-  content: "– ";
-  color: var(--c-line);
+  content: "";
+  display: inline-block;
+  width: 4px;
+  height: 4px;
+  margin-right: 6px;
+  vertical-align: middle;
+  border-radius: 50%;
+  background: var(--c-line);
 }
 .toc__link:hover { color: var(--c-accent); background: var(--c-bg); text-decoration: none; }
 .toc__link.is-active {

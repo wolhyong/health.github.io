@@ -25,16 +25,16 @@ tags: [마그네슘, 건강기능식품, 영양제 고르는 법]
 | --- | --- | --- |
 | 건강기능식품 1일 섭취량 | 94.5~250mg | 식약처 「건강기능식품의 기준 및 규격」이 정한 기능성 표시 제품의 섭취 범위 |
 | 1일 영양성분 기준치 | 315mg | 제품 라벨의 "1일 영양성분 기준치 대비 %"를 계산하는 표시 기준 |
-| 권장섭취량 | 남성 360~370mg, 여성 280mg | 2020 한국인 영양소 섭취기준. 음식으로 먹는 양까지 합친 하루 권장량 |
+| 권장섭취량 | 남성 360mg(19~29세)·380mg(30세 이상), 여성 280mg | 2025 한국인 영양소 섭취기준. 음식으로 먹는 양까지 합친 하루 권장량 |
 | 상한섭취량 | 350mg | **식품 외 급원(보충제·의약품)으로 먹는 양**의 상한 |
 
 여기서 중요한 것은 마지막 줄입니다. 마그네슘의 상한섭취량 350mg은 **음식으로 먹는 양에는
 적용되지 않습니다.** 음식으로 마그네슘을 많이 먹어서 생기는 부작용은 보고된 바가 없고,
 영양제처럼 한 번에 많이 들어오는 마그네슘에서 문제가 생깁니다.
 
-2020 한국인 영양소 섭취기준은 이 350mg을 이렇게 계산했습니다. 성인에서 보충제 형태로
-마그네슘을 먹였을 때 설사·위장 증상이 나타나지 않은 최대량을 360mg으로 보고, 불확실성을
-거의 반영하지 않아 350mg으로 정했습니다. 즉 **설사가 기준선**입니다.
+상한섭취량 350mg은 보충제 형태로 마그네슘을 먹였을 때 설사·위장 증상이 나타나지 않은
+최대량(360mg)을 근거로 정해졌습니다. 즉 **설사가 기준선**입니다. 이 값은 성인 기준이며,
+2025 한국인 영양소 섭취기준에서는 15~18세 330mg, 12~14세 270mg으로 연령에 따라 달라집니다.
 
 > 영양제를 두세 개 함께 먹는다면 마그네슘 함량을 **합산**해야 합니다. 종합비타민, 눈 영양제,
 > 수면 보조제에 마그네슘이 들어 있는 경우가 흔합니다.
@@ -156,7 +156,7 @@ tags: [마그네슘, 건강기능식품, 영양제 고르는 법]
 
 <details>
 <summary>Q. 어린이·청소년도 기준이 같나요?</summary>
-<p>아니요. 권장섭취량은 연령별로 다릅니다. 2020 한국인 영양소 섭취기준에서 12~14세 남성 320mg·여성 290mg, 15~18세 남성 410mg·여성 340mg입니다. 어린이에게 보충제를 먹일 때는 소아청소년과 의사와 상담하세요.</p>
+<p>아니요. 권장섭취량과 상한섭취량 모두 연령별로 다릅니다. 2025 한국인 영양소 섭취기준에서 12~14세 남성 320mg·여성 290mg, 15~18세 남성 410mg·여성 340mg이고, 상한섭취량(식품 외 급원)은 12~14세 270mg·15~18세 330mg입니다. 어린이에게 보충제를 먹일 때는 소아청소년과 의사와 상담하세요.</p>
 </details>
 
 ## 정리
@@ -169,7 +169,7 @@ tags: [마그네슘, 건강기능식품, 영양제 고르는 법]
 ## 참고자료
 
 1. 식품의약품안전처, 「건강기능식품의 기준 및 규격」 — 마그네슘(제1호 제16목): 기능성 내용, 1일 섭취량 94.5~250mg — [식품안전나라](https://www.foodsafetykorea.go.kr)
-2. 보건복지부·한국영양학회, 「2020 한국인 영양소 섭취기준」 — 마그네슘 권장섭취량 및 상한섭취량(식품 외 급원 350mg/일) — [mohw.go.kr](https://www.mohw.go.kr)
+2. 보건복지부·한국영양학회, 「2025 한국인 영양소 섭취기준」 — 마그네슘 권장섭취량 및 상한섭취량(식품 외 급원 350mg/일, 성인) — [mohw.go.kr](https://www.mohw.go.kr/board.es?act=view&bid=0019&list_no=1488446&mid=a10411010200&tag=)
 3. Firoz M, Graber M. Bioavailability of US commercial magnesium preparations. *Magnes Res*. 2001;14(4):257-262. — [PubMed](https://pubmed.ncbi.nlm.nih.gov/11794633)
 4. Walker AF, et al. Mg citrate found more bioavailable than other Mg preparations in a randomised, double-blind study. *Magnes Res*. 2003;16(3):183-191. — [PubMed](https://pubmed.ncbi.nlm.nih.gov/14596323)
 5. Kappeler D, et al. Higher bioavailability of magnesium citrate as compared to magnesium oxide shown by evaluation of urinary excretion and serum levels after single-dose administration in a randomized cross-over study. *BMC Nutr*. 2017;3:7. — [Springer](https://link.springer.com/article/10.1186/s40795-016-0121-3)
