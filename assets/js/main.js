@@ -119,6 +119,24 @@
 
     toc.hidden = false;
 
+    /* 모바일: 목차 접기/펼치기 */
+    var title = toc.querySelector('.toc__title');
+    if (title) {
+      if (window.innerWidth < 1024) title.setAttribute('aria-expanded', 'false');
+      var toggleToc = function () {
+        if (window.innerWidth >= 1024) return;
+        var open = toc.classList.toggle('is-open');
+        title.setAttribute('aria-expanded', open ? 'true' : 'false');
+      };
+      title.addEventListener('click', toggleToc);
+      title.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          toggleToc();
+        }
+      });
+    }
+
     if (!('IntersectionObserver' in window)) return;
 
     var activeLink = null;

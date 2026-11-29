@@ -4,7 +4,7 @@ layout: default
 {%- assign _cat = page.categories | first -%}
 {%- assign _catmeta = site.data.categories | where: "name", _cat | first -%}
 <article class="post">
-  <div class="wrapper wrapper--narrow">
+  <div class="wrapper post__wrapper">
 
     <nav class="breadcrumb" aria-label="현재 위치">
       <a href="{{ '/' | relative_url }}">홈</a>
@@ -47,35 +47,43 @@ layout: default
     {% include ad.html slot="post_top" %}
     {% include disclaimer-box.html %}
 
-    <nav class="toc" id="post-toc" aria-label="목차" hidden>
-      <p class="toc__title">{% include icon.html name="note" size="16" %}<span>목차</span></p>
-      <ol class="toc__list" id="post-toc-list"></ol>
-    </nav>
+    <div class="post-layout">
+      <div class="post-main">
+        <div class="prose" id="post-content">
+          {{ content }}
+        </div>
 
-    <div class="prose" id="post-content">
-      {{ content }}
+        {% include ad.html slot="post_bottom" %}
+        {% include author-box.html %}
+
+        {%- if page.previous or page.next %}
+        <nav class="post-nav" aria-label="이전 글과 다음 글">
+          {%- if page.previous %}
+          <a class="post-nav__item" href="{{ page.previous.url | relative_url }}">
+            <span class="post-nav__label">이전 글</span>
+            <strong>{{ page.previous.title }}</strong>
+          </a>
+          {%- endif %}
+          {%- if page.next %}
+          <a class="post-nav__item post-nav__item--next" href="{{ page.next.url | relative_url }}">
+            <span class="post-nav__label">다음 글</span>
+            <strong>{{ page.next.title }}</strong>
+          </a>
+          {%- endif %}
+        </nav>
+        {%- endif %}
+
+        {% include related-posts.html %}
+      </div>
+
+      <aside class="post-side">
+        <nav class="toc" id="post-toc" aria-label="목차" hidden>
+          <p class="toc__title" role="button" tabindex="0" aria-expanded="true">
+            {% include icon.html name="note" size="16" %}<span>목차</span><span class="toc__caret" aria-hidden="true"></span>
+          </p>
+          <ol class="toc__list" id="post-toc-list"></ol>
+        </nav>
+      </aside>
     </div>
-
-    {% include ad.html slot="post_bottom" %}
-    {% include author-box.html %}
-
-    {%- if page.previous or page.next %}
-    <nav class="post-nav" aria-label="이전 글과 다음 글">
-      {%- if page.previous %}
-      <a class="post-nav__item" href="{{ page.previous.url | relative_url }}">
-        <span class="post-nav__label">이전 글</span>
-        <strong>{{ page.previous.title }}</strong>
-      </a>
-      {%- endif %}
-      {%- if page.next %}
-      <a class="post-nav__item post-nav__item--next" href="{{ page.next.url | relative_url }}">
-        <span class="post-nav__label">다음 글</span>
-        <strong>{{ page.next.title }}</strong>
-      </a>
-      {%- endif %}
-    </nav>
-    {%- endif %}
-
-    {% include related-posts.html %}
   </div>
 </article>
