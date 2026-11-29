@@ -196,10 +196,27 @@ button { font: inherit; color: inherit; }
   border-radius: 12px;
   color: var(--c-text);
   cursor: pointer;
+  line-height: 0;
+}
+/* 3줄 아이콘을 버튼 정중앙에 두기 위해 아이콘 래퍼를 정사각 flex 박스로 고정한다. */
+.nav-toggle__open,
+.nav-toggle__close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  line-height: 0;
+}
+.nav-toggle__open .icon,
+.nav-toggle__close .icon {
+  display: block;
+  width: 22px;
+  height: 22px;
 }
 .nav-toggle__close { display: none; }
 .nav-toggle[aria-expanded="true"] .nav-toggle__open { display: none; }
-.nav-toggle[aria-expanded="true"] .nav-toggle__close { display: grid; }
+.nav-toggle[aria-expanded="true"] .nav-toggle__close { display: inline-flex; }
 
 /* ---------- Hero ---------- */
 .hero {
