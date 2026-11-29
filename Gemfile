@@ -1,5 +1,11 @@
 source "https://rubygems.org"
 
-# GitHub Pages 기본 빌드와 같은 버전대를 로컬에서 재현합니다.
-# (GitHub Pages 자체 빌드에서는 이 Gemfile을 사용하지 않습니다.)
-gem "github-pages", group: :jekyll_plugins
+# Cloudflare Pages 빌드(및 로컬 미리보기)용 Jekyll 구성입니다.
+# GitHub Pages 레거시 빌드는 자체 젬 환경을 쓰므로 이 파일을 사용하지 않습니다.
+gem "jekyll", "~> 4.3"
+
+group :jekyll_plugins do
+  gem "jekyll-seo-tag"
+  gem "jekyll-sitemap"
+  gem "jekyll-feed"
+end
