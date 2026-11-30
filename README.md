@@ -14,7 +14,7 @@ _data/categories.yml         카테고리 정의 (내비게이션·홈·카테�
 _layouts/
   default.html               공통 뼈대
   post.html                  글 레이아웃 (목차·면책·광고·관련 글)
-  page.html                  고정 페이지 (소개·개인정보·면책·문의)
+  page.html                  고정 페이지 (소개·개인정보·면책)
   category.html              카테고리 아카이브
 _includes/
   head.html                  메타·SEO·폰트·AdSense 스크립트
@@ -30,7 +30,7 @@ assets/css/main.css          전체 스타일 (프레임워크 없음)
 assets/js/main.js            메뉴·필터·목차·표 래퍼·맨 위로
 _posts/                      글
 category/<slug>/index.html   카테고리 페이지
-about.md privacy.md disclaimer.md contact.md
+about.md privacy.md disclaimer.md
 robots.txt 404.html
 ```
 
