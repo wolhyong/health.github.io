@@ -15,8 +15,8 @@ baseurl: ""
 author:
   name: "건강노트 편집팀"
 
-# 사이트 전체 기본 이미지 (og:image) — 필요할 때 경로를 넣으세요
-# image: "/assets/img/og-default.png"
+# 기본 og:image — 아래 defaults 로 모든 글·페이지에 적용됩니다.
+# 개별 글에 image: 를 넣으면 그 값이 우선합니다.
 
 # ── Google 검색·분석 ──────────────────────────
 # google_site_verification: Search Console 인증 코드 (jekyll-seo-tag가 메타태그로 출력)
@@ -58,11 +58,21 @@ defaults:
       type: "posts"
     values:
       layout: "post"
+      image:
+        path: "/assets/img/og-default.png"
+        width: 1200
+        height: 630
+        alt: "건강노트 — 근거로 읽는 건강 정보"
   - scope:
       path: ""
       type: "pages"
     values:
       layout: "page"
+      image:
+        path: "/assets/img/og-default.png"
+        width: 1200
+        height: 630
+        alt: "건강노트 — 근거로 읽는 건강 정보"
 
 exclude:
   - README.md

@@ -149,9 +149,11 @@ button { font: inherit; color: inherit; }
 .brand__mark {
   display: grid;
   place-items: center;
+  flex: none;
   color: var(--c-accent);
   line-height: 0;
 }
+.brand__svg { display: block; }
 
 .brand__text { display: flex; flex-direction: column; line-height: 1.2; }
 .brand__text strong { font-size: 1.06rem; font-weight: 800; letter-spacing: -.02em; }
