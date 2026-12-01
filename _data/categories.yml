@@ -17,7 +17,7 @@
   slug: "symptoms-checkup"
   url: "/category/symptoms-checkup/"
   icon: "stethoscope"
-  summary: "생활 증상·건강검진 수치 가이드"
+  summary: "생활 증상·건강검진 수치 읽기"
 
 - name: "생활루틴"
   slug: "daily-routine"
