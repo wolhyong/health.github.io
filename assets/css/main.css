@@ -1216,6 +1216,11 @@ button { font: inherit; color: inherit; }
   .prose { font-size: 1.045rem; }
 }
 
+@media (max-width: 520px) {
+  .table-wrap--fit table { min-width: 0; }
+  .table-wrap--fit thead th { white-space: normal; }
+}
+
 @media (max-width: 760px) {
   .nav-toggle { display: inline-flex; }
 

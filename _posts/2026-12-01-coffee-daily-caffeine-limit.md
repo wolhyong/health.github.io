@@ -23,16 +23,23 @@ tags: [카페인, 커피, 수면, 고카페인 음료]
 
 식약처가 2026년 10월 20일 보도자료에 붙인 참고치입니다. 1회 분량 기준입니다.
 
-| 식품 | 1회 분량 | 카페인 |
-| --- | --- | --- |
-| 커피전문점 아메리카노 | 355mL | 150mg |
-| 커피음료(캔·병) | 250mL | 103mg |
-| 에너지젤리 | 20g | 100mg |
-| 에너지음료 | 250mL | 80mg |
-| 커피맛 우유 | 200mL | 47mg |
-| 콜라 | 250mL | 25mg |
-| 녹차 | 티백 1개 | 22mg |
-| 초콜릿 | 30g | 16mg |
+<div class="table-wrap table-wrap--fit">
+<table>
+  <thead>
+    <tr><th>식품</th><th>1회 분량</th><th>카페인</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>커피전문점 아메리카노</td><td>355mL</td><td>150mg</td></tr>
+    <tr><td>커피음료(캔·병)</td><td>250mL</td><td>103mg</td></tr>
+    <tr><td>에너지젤리</td><td>20g</td><td>100mg</td></tr>
+    <tr><td>에너지음료</td><td>250mL</td><td>80mg</td></tr>
+    <tr><td>커피맛 우유</td><td>200mL</td><td>47mg</td></tr>
+    <tr><td>콜라</td><td>250mL</td><td>25mg</td></tr>
+    <tr><td>녹차</td><td>티백 1개</td><td>22mg</td></tr>
+    <tr><td>초콜릿</td><td>30g</td><td>16mg</td></tr>
+  </tbody>
+</table>
+</div>
 
 이 표로 400mg을 나누면 이렇게 됩니다.
 
@@ -66,11 +73,18 @@ tags: [카페인, 커피, 수면, 고카페인 음료]
 
 성인 400mg은 모든 사람에게 같은 값이 아닙니다. 식약처 기준은 세 갈래입니다.
 
-| 대상 | 최대 일일 섭취 권고량 | 아메리카노 355mL로 환산 |
-| --- | --- | --- |
-| 성인 | 400mg | 두 잔 반 |
-| 임산부 | 300mg | 두 잔 |
-| 어린이·청소년 | 체중 1kg당 2.5mg | 60kg이면 한 잔 |
+<div class="table-wrap table-wrap--fit">
+<table>
+  <thead>
+    <tr><th>대상</th><th>하루 상한</th><th>아메리카노 355mL로</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>성인</td><td>400mg</td><td>두 잔 반</td></tr>
+    <tr><td>임산부</td><td>300mg</td><td>두 잔</td></tr>
+    <tr><td>어린이·청소년</td><td>체중 1kg당 2.5mg</td><td>60kg이면 한 잔</td></tr>
+  </tbody>
+</table>
+</div>
 
 청소년은 몸무게로 계산합니다. 50kg이면 125mg, 60kg이면 150mg, 70kg이면 175mg입니다.
 식약처가 밝힌 고3 평균 체중(2025년 학생 건강검사)은 남학생 73.4kg, 여학생 58.4kg입니다.
